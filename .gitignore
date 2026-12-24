@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+# local screenshot baselines
+contact/
+*.tar
+*.zip
+/private/
+.DS_Store
